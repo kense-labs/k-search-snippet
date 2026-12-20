@@ -1,6 +1,6 @@
 # k-search-snippet
 
-K0719 · 摘要片段选择 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0719 · 摘要片段选择 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 高密度摘要窗口选择器，滑动定宽窗口定位包含最多目标字符的片段起止边界并自动裁剪至文档长度内。
 
@@ -11,7 +11,7 @@ K0719 · 摘要片段选择 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import search_snippet;`：
 
 ```sh
-k add kense-labs/k-search-snippet --version "^0.1.0"
+k add kense-labs/k-search-snippet --version "^0.1.1"
 k lock
 k audit
 ```

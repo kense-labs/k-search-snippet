@@ -1,7 +1,7 @@
 namespace search_snippet;
 
 import std;
-import .internal.core;
+import .internal.search_snippet_core;
 
 struct Excerpt {
     ok:    bool = false,
@@ -22,9 +22,9 @@ fn choose_excerpt(doc: const u8[:], target: u8, win_len: i64) -> Excerpt {
     }
     let eff = if win_len < doc.len { win_len } else { doc.len };
     var best_start: i64 = 0;
-    var best_score = core::count_char(doc, 0, eff, target);
+    var best_score = search_snippet_core::count_char(doc, 0, eff, target);
     for s in 1..(doc.len - eff + 1) {
-        let score = core::count_char(doc, s, s + eff, target);
+        let score = search_snippet_core::count_char(doc, s, s + eff, target);
         if score > best_score {
             best_score = score;
             best_start = s;

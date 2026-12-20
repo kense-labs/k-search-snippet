@@ -1,4 +1,4 @@
-namespace core;
+namespace search_snippet_core;
 
 import std;
 

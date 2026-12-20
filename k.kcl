@@ -1,6 +1,6 @@
 package {
     name = "search_snippet"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0719 K 摘要片段选择 (数据与存储 / 检索与排序)"

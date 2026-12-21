@@ -11,12 +11,12 @@ struct Excerpt {
     hits:  i64  = 0,
 }
 
-fn snippet_diagnostic(rc: i64) -> const u8[:] {
+inline fn snippet_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "empty document or non-positive window length";
 }
 
-fn choose_excerpt(doc: const u8[:], target: u8, win_len: i64) -> Excerpt {
+inline fn choose_excerpt(doc: const u8[:], target: u8, win_len: i64) -> Excerpt {
     if doc.len == 0 || win_len <= 0 {
         return Excerpt { ok: false, rc: 1, start: 0, end: 0, hits: 0 };
     }
